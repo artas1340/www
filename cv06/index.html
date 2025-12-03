@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>My Pokedex</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/main.css" />
+    <link rel="icon" type="img/png" href="img/pokeball.png" />
+</head>
+
+<body>
+    <header>
+        <h1>My Favorite Pokemons</h1>
+    </header>
+    <hr>
+    <main>
+        <p>Add a pokemon by typing a name and clicking the button</p>
+        <p>Then you can click on a pokemon call it out</p>
+        <form id="pokemon-form">
+            <div class="form-row">
+                <input id="pokemon-name" placeholder="Pokemon name">
+                <button id="add-button">Add to list</button>
+            </div>
+        </form>
+        <hr />
+        <h3 id="selected-pokemon">&nbsp;</h3>
+        <hr />
+        <ul id="pokemon-list">
+            
+        </ul>
+        <div class="pokeball"></div>
+    </main>
+    <footer>2018 &copy; Severus Snape</footer>
+    <script src="//code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
